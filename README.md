@@ -1,16 +1,27 @@
-# atmos_app
+Atmos App 🌤️
+Atmos App is a sleek, high-performance weather tool built with Flutter. It provides real-time atmospheric data with a focus on speed, clarity, and a minimalist user experience.
 
-A new Flutter project.
+🚀 Overview
+Atmos App: Your world, clearly forecasted. Get reliable real-time updates powered by the OpenWeather API. Explore any city worldwide with an intuitive search tool. Access vital metrics like humidity, wind speed, and daily highs/lows in a responsive interface.
 
-## Getting Started
+✨ Key Features
+Real-time Data: Live updates for any city using the OpenWeather infrastructure.
 
-This project is a starting point for a Flutter application.
+Smart Search Dialog: A custom StatefulWidget dialog to quickly switch between locations.
 
-A few resources to get you started if this is your first Flutter project:
+State Persistence: Remembers your last successful search to "undo" changes if a city isn't found.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Dynamic UI: Clean layouts that adapt to current weather conditions and temperatures.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Comprehensive Metrics: Tracking humidity, wind speed, and temperature ranges.
+
+🛠️ Tech Stack
+Framework: Flutter
+
+Language: Dart
+
+API: OpenWeatherMap API
+
+Packages: * weather: For API communication.
+
+intl: For date and time formatting.
